@@ -1,0 +1,10 @@
+{
+  "total_defaults": 1410,
+  "total_customers": 8000,
+  "top10_pct_customers_capture_rate": 0.4957,
+  "top20_pct_customers_capture_rate": 0.7291,
+  "top30_pct_customers_capture_rate": 0.8738,
+  "random_baseline_top10_capture": 0.1,
+  "random_baseline_top20_capture": 0.2,
+  "random_baseline_top30_capture": 0.3
+}

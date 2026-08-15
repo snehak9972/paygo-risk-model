@@ -1,0 +1,62 @@
+{
+  "best_model": "logistic_regression",
+  "model_comparison": {
+    "logistic_regression": {
+      "cv_roc_auc_mean": 0.9275,
+      "cv_roc_auc_std": 0.0084
+    },
+    "gradient_boosting": {
+      "cv_roc_auc_mean": 0.9241,
+      "cv_roc_auc_std": 0.0094
+    },
+    "xgboost": {
+      "cv_roc_auc_mean": 0.9207,
+      "cv_roc_auc_std": 0.0093
+    }
+  },
+  "roc_auc": 0.9391,
+  "pr_auc": 0.8068,
+  "brier_score_raw": 0.1061,
+  "brier_score_calibrated": 0.0693,
+  "confusion_matrix": [
+    [
+      1613,
+      35
+    ],
+    [
+      163,
+      189
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.9082207207207207,
+      "recall": 0.9787621359223301,
+      "f1-score": 0.9421728971962616,
+      "support": 1648.0
+    },
+    "1": {
+      "precision": 0.84375,
+      "recall": 0.5369318181818182,
+      "f1-score": 0.65625,
+      "support": 352.0
+    },
+    "accuracy": 0.901,
+    "macro avg": {
+      "precision": 0.8759853603603603,
+      "recall": 0.7578469770520742,
+      "f1-score": 0.7992114485981308,
+      "support": 2000.0
+    },
+    "weighted avg": {
+      "precision": 0.8968738738738739,
+      "recall": 0.901,
+      "f1-score": 0.8918504672897196,
+      "support": 2000.0
+    }
+  },
+  "n_train": 6000,
+  "n_test": 2000,
+  "base_rate": 0.1762,
+  "n_features": 30
+}
